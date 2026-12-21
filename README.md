@@ -15,5 +15,6 @@ E-commerce website for CS439 Cloud Computing, Assignment 2.
 - Amazon CloudWatch (monitoring dashboard and alarm)
 
 ## Group Members
-- Name – ID
-- Name – ID
+- F2023266662 Muhmmad Arib     
+- F2023266601 Abdul Moqeet
+- F2023266602 Waleed Tariq
