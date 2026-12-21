@@ -1,2 +1,19 @@
-# giftora-ecommerce-aws
-Giftora e-commerce website deployed on AWS (EC2, S3, CloudWatch)
+# Giftora – Personalized Gift Store
+
+E-commerce website for CS439 Cloud Computing, Assignment 2.
+
+**Live website:** http://YOUR_PUBLIC_IP
+
+## Features
+- Product catalogue with search and category filter
+- Add to cart, quantity control, cart total
+- Checkout form and order confirmation (simulated payment)
+
+## AWS Services Used
+- Amazon EC2 (Apache web server hosting)
+- Amazon S3 (product images)
+- Amazon CloudWatch (monitoring dashboard and alarm)
+
+## Group Members
+- Name – ID
+- Name – ID
